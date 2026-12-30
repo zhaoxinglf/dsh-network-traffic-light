@@ -1,0 +1,3 @@
+- insert:
+    - id: network-traffic-light
+      name: 'dsh-network-traffic-light'

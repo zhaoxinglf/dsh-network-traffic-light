@@ -1,0 +1,59 @@
+{
+  "name": "dsh-network-traffic-light",
+  "version": "1.7.0",
+  "description": "Shows network health as a traffic light in the DSH Web GUI and on the Windows taskbar.",
+  "license": "MIT",
+  "author": "zhaoxinglf",
+  "homepage": "https://github.com/zhaoxinglf/dsh-network-traffic-light#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhaoxinglf/dsh-network-traffic-light.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhaoxinglf/dsh-network-traffic-light/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "network",
+    "network-monitor",
+    "traffic-light",
+    "windows",
+    "taskbar"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg",
+    "taskbar-helper.exe",
+    "tools/taskbar-helper.cs",
+    "tools/build-taskbar-helper.ps1"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

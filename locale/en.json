@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Network traffic light",
+    "description": "Shows network health as a traffic light in the bottom-right of the Web GUI and, in the Windows desktop app, as a larger horizontal traffic light overlaid on the primary taskbar at the right end of the running-app area, clear of the notification area: red for disconnected, amber for congestion, and green for a good network. It probes small public URLs every five seconds without sending page data; click the in-app light to check again. The taskbar display is a topmost click-through overlay that needs the built-in .NET Framework 4.8 and is hidden when the taskbar is hidden or a fullscreen app covers it. Hovering the taskbar light shows up to eight hours of latency history plus live upload/download speeds and active TCP connection count. Disabling the plugin removes both indicators and stops probing."
+  }
+}
